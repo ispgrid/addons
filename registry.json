@@ -136,6 +136,19 @@
                     ]
                 }
             }
+        },
+        "ispgrid/network-maps": {
+            "description": "Fibre and radio networks on a map for ISPGrid: trace customers, test cuts and find breaks.",
+            "author": "ISPGrid",
+            "official": true,
+            "versions": {
+                "v0.2.0": {
+                    "commit": "5512bd58e3e8719eac12c9987e25fc186c2f6e1b",
+                    "core": [
+                        "0.1"
+                    ]
+                }
+            }
         }
     }
 }
