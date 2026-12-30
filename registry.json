@@ -69,6 +69,19 @@
                 }
             }
         },
+        "ispgrid/ipam": {
+            "description": "IP address management (IPAM) for ISPGrid.",
+            "author": "ISPGrid",
+            "official": true,
+            "versions": {
+                "v0.1.0": {
+                    "commit": "31b7f05449beec632ef9836b057e26b6fff802e7",
+                    "core": [
+                        "0.1"
+                    ]
+                }
+            }
+        },
         "ispgrid/ipdr": {
             "description": "Session records (IPDR) for ISPGrid: every session kept for two years and searchable by IP and time.",
             "author": "ISPGrid",
